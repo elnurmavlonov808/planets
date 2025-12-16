@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets Information</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        :root {
+            --mercury-color: #06285b;
+            --venus-color: #e39e54;
+            --earth-color: #6b93d6;
+            --mars-color: #c1440e;
+            --jupiter-color: #c19c75;
+            --saturn-color: #e3d8b0;
+            --uranus-color: #b8e2e2;
+            --neptune-color: #3e66fa;
+        }
+
+        body {
+            background-image: url(https://hthayat.haberturk.com/im/2018/11/08/ver1541675787/1066786_1920x1080.jpg);
+            background-repeat: no-repeat;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .planet-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .planet-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .planet-header {
+            padding: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .planet-icon {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .stats-container {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-item {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+            padding-bottom: 5px;
+        }
+
+        .nav-tabs .nav-link {
+            color: rgba(255, 255, 255, 0.7);
+            border: none;
+            padding: 10px 15px;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: #fff;
+            background: transparent;
+            border-bottom: 2px solid #4d79ff;
+        }
+
+        .tab-content {
+            padding: 20px 0;
+        }
+
+        .planet-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #d9ff05, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .source {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 10px;
+        }
+
+        .planet-image {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .planet-title {
+                font-size: 2rem;
+            }
+
+            .planet-icon {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-globe-americas me-2"></i>JUPITER
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">The Planets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mercuriy.html">Mercuriy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="venus.html">Venus</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="earth.html">EARTH</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mars.html">MARS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="saturn.html">Saturn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="uranus.html">Uranus</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="neptune.html">Neptune</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container my-5">
+        <h1 class="text-center mb-5 planet-title">JUPITER PLANET</h1>
+
+        <div class="row">
+            <div class="col-lg-12 col-md-8 col-sm-12 mb-8">
+                <div class="planet-card h-100">
+                    <div class="planet-header text-center">
+                        <div class="planet-icon" style="color: var(--jupiter-color);">
+                            <i class="fas fa-circle"></i>
+                        </div>
+                        <h5>JUPITER</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats-container">
+                            <div class="stat-item">
+                                <p>Jupiter is the first planet from the Sun and the smallest in the Solar System. It is
+                                    a rocky planet with a trace atmosphere and a surface gravity slightly higher than
+                                    that of Mars. The surface of Mercury is similar to Earth's Moon, being heavily
+                                    cratered, with an expansive rupes system generated from thrust faults, and bright
+                                    ray systems, formed by ejecta. Its largest crater, Caloris Planitia, has a diameter
+                                    of 1,550 km </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+        <br><br>
+        <br><br>
+        <br><br>
+
+
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-sm-2 mb-4">
+                    <div class="card bg-transparent border-3 text-white custom-border cursor-pointer">
+                        <div style="color: #d9ff00;" class="card-body">
+                            <h6 class="card-title">ROTATION TIME</h6>
+                            <p class="card-text">243 DAYS</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-2 mb-4">
+                    <div class="card bg-transparent border-3 text-white custom-border cursor-pointer">
+                        <div style="color: #d9ff00;" class="card-body">
+                            <h6 class="card-title">REVOLUTION</h6>
+                            <p class="card-text">224.7 DAYS</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-2 mb-4">
+                    <div class="card bg-transparent border-3 text-white custom-border cursor-pointer">
+                        <div style="color: #d9ff00;" class="card-body">
+                            <h6 class="card-title">RADIUS</h6>
+                            <p class="card-text">6,051.8 KM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-2 mb-4">
+                    <div class="card bg-transparent border-3 text-white custom-border cursor-pointer">
+                        <div style="color: #d9ff00;" class="card-body">
+                            <h6 class="card-title">AVERAGE TEMP.</h6>
+                            <p class="card-text">471°C</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
